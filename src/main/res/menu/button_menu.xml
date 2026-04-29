@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="home"
+        android:icon="@drawable/baseline_home_24"
+        android:id="@+id/home"/>
+    <item android:title="profile"
+        android:icon="@drawable/profile"
+        android:id="@+id/profile"/>
+    <item android:title="grades"
+        android:icon="@drawable/baseline_grading_24"
+        android:id="@+id/grades"/>
+    <item android:title="attendance"
+        android:icon="@drawable/outline_book_24"
+        android:id="@+id/attendance"/>
+
+</menu>
